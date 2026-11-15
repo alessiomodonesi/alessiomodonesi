@@ -37,9 +37,9 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 > **Industrial Automation Lab** · *AWL, Siemens*
 * Real-time control system and laboratory projects developed for the Embedded Real-Time Control course on STM32 microcontrollers.
 
-#### ⏱️ [STM32-Lab](https://github.com/alessiomodonesi/STM32-Lab)
-> **Embedded Systems Personal Lab** · *C, STM32*
-* Real-time control system and laboratory projects developed on STM32 microcontrollers.
+#### 🎛️ [Embedded-Control-Lab](https://github.com/alessiomodonesi/Embedded-Control-Lab)
+> **Personal Embedded Systems Lab** · *C, C++, STM32, ESP32, Analog Electronics*
+* Hands-on laboratory integrating STM32 microcontrollers, ESP32 simulation, and analog circuits to implement and test PI/PID control algorithms.
 
 #### 📱 [simon-prototype-android](https://github.com/alessiomodonesi/simon-prototype-android)
 > **Embedded Systems Project** · *Kotlin, Android*
