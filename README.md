@@ -37,17 +37,21 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 > **Industrial Automation Lab** · *AWL, Siemens*
 * Real-time control system and laboratory projects developed for the Embedded Real-Time Control course on STM32 microcontrollers.
 
-#### 📡 [LiDAR-Project](https://github.com/alessiomodonesi/LiDAR-Project)
-> **Programming Course Project** · *C++*
-* Midterm programming assignment focusing on data processing and algorithms for LiDAR sensors.
-
-#### 🏠 [DomoticSystem](https://github.com/alessiomodonesi/DomoticSystem)
-> **Final Programming Project** · *C++*
-* Object-oriented domotic/smart-home system simulation developed for the final C++ programming exam.
+#### ⏱️ [STM32-Lab](https://github.com/alessiomodonesi/STM32-Lab)
+> **Embedded Systems Personal Lab** · *C, STM32*
+* Real-time control system and laboratory projects developed on STM32 microcontrollers.
 
 #### 📱 [simon-prototype-android](https://github.com/alessiomodonesi/simon-prototype-android)
 > **Embedded Systems Project** · *Kotlin, Android*
 * Android-based prototype app created for the Embedded Systems Programming course.
+  
+#### 🏠 [DomoticSystem](https://github.com/alessiomodonesi/DomoticSystem)
+> **Final Programming Project** · *C++*
+* Object-oriented domotic/smart-home system simulation developed for the final C++ programming exam.
+
+#### 📡 [LiDAR-Project](https://github.com/alessiomodonesi/LiDAR-Project)
+> **Programming Course Project** · *C++*
+* Midterm programming assignment focusing on data processing and algorithms for LiDAR sensors.
 
 #### ⚙️ [nonsense-generator](https://github.com/alessiomodonesi/nonsense-generator)
 > **Software Engineering Project** · *Java*
