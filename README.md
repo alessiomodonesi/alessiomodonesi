@@ -35,7 +35,7 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 
 #### 🏭 [PLC-Programming](https://github.com/alessiomodonesi/PLC-Programming)
 > **Industrial Automation Lab** · *AWL, Siemens*
-* Real-time control system and laboratory projects developed for the Embedded Real-Time Control course on STM32 microcontrollers.
+- Industrial automation and PLC logic control projects developed in AWL for Siemens S7 architectures.
 
 #### 🎛️ [Embedded-Control-Lab](https://github.com/alessiomodonesi/Embedded-Control-Lab)
 > **Personal Embedded Systems Lab** · *C, C++, STM32, ESP32, Analog Electronics*
@@ -56,6 +56,10 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 #### ⚙️ [nonsense-generator](https://github.com/alessiomodonesi/nonsense-generator)
 > **Software Engineering Project** · *Java*
 * Academic team project developed during the Software Engineering course.
+
+#### 🤖 [agent-toolkit](https://github.com/alessiomodonesi/agent-toolkit)
+> **AI Coding Environment** · *JSON, CLI, OpenCode*
+- Personal configuration setup for the OpenCode AI coding agent, featuring custom rules, plugin integrations, and dynamic context pruning (`dcp`).
 
 ---
 
