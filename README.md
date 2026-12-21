@@ -44,7 +44,7 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 > **Programming Course Project** · *C++*
 - Midterm programming assignment focusing on data processing and algorithms for LiDAR sensors.
 
-#### 🧬 [ML-binary-classification-project](https://github.com/alessiomodonesi/ML-binary-classification-project)
+#### 🧬 [ML-Binary-Classification-Project](https://github.com/alessiomodonesi/ML-Binary-Classification-Project)
 > **Machine Learning Course Project** · *Python, scikit-learn, pandas, Jupyter*
 - Binary classifier for a 16-feature biological dataset, using standardized pipelines, stratified 5-fold cross-validation, grid search, and linear/RBF SVM kernels.
 
