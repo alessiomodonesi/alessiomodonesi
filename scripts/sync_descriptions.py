@@ -49,7 +49,7 @@ def main() -> None:
         nonlocal updated_count
         start_tag, repo_name, current_block, end_tag = match.groups()
         remote_desc = fetch_description(repo_name)
-        new_block = f"- {remote_desc}\n"
+        new_block = f"{remote_desc}\n"
 
         if new_block != current_block:
             updated_count += 1
