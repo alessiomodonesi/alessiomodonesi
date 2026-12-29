@@ -25,45 +25,64 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 ### 📂 Projects & Labs
 
 #### 🤖 [agent-toolkit](https://github.com/alessiomodonesi/agent-toolkit)
+
 > **AI Coding Environment & Tooling** · *JSON, Markdown, CLI, OpenCode*
-- Modular configuration suite for AI coding agents, featuring OpenCode CLI settings, custom agent rules, dynamic context pruning (`dcp`), and curated external skill integrations.
+<!-- DESC:agent-toolkit:START -->
+<!-- DESC:agent-toolkit:END -->
 
 #### 🏠 [DomoticSystem](https://github.com/alessiomodonesi/DomoticSystem)
+
 > **Final Programming Project** · *C++*
-- Object-oriented domotic/smart-home system simulation developed for the final C++ programming exam.
+<!-- DESC:DomoticSystem:START -->
+<!-- DESC:DomoticSystem:END -->
 
 #### 🎛️ [Embedded-Control-Lab](https://github.com/alessiomodonesi/Embedded-Control-Lab)
+
 > **Personal Embedded Systems Lab** · *C, C++, STM32, ESP32, Analog Electronics*
-- Hands-on laboratory integrating STM32 microcontrollers, ESP32 simulation, and analog circuits to implement and test PI/PID control algorithms.
+<!-- DESC:Embedded-Control-Lab:START -->
+<!-- DESC:Embedded-Control-Lab:END -->
 
 #### ⏱️ [EmbeddedRTC-Lab](https://github.com/alessiomodonesi/EmbeddedRTC-Lab)
+
 > **Embedded Systems Lab** · *C, STM32*
-- Real-time control system and laboratory projects developed for the Embedded Real-Time Control course on STM32 microcontrollers.
+<!-- DESC:EmbeddedRTC-Lab:START -->
+<!-- DESC:EmbeddedRTC-Lab:END -->
 
 #### 📡 [LiDAR-Project](https://github.com/alessiomodonesi/LiDAR-Project)
+
 > **Programming Course Project** · *C++*
-- Midterm programming assignment focusing on data processing and algorithms for LiDAR sensors.
+<!-- DESC:LiDAR-Project:START -->
+<!-- DESC:LiDAR-Project:END -->
 
 #### 🧬 [ML-Binary-Classification-Project](https://github.com/alessiomodonesi/ML-Binary-Classification-Project)
+
 > **Machine Learning Course Project** · *Python, scikit-learn, pandas, Jupyter*
-- Binary classifier for a 16-feature biological dataset, using standardized pipelines, stratified 5-fold cross-validation, grid search, and linear/RBF SVM kernels.
+<!-- DESC:ML-Binary-Classification-Project:START -->
+<!-- DESC:ML-Binary-Classification-Project:END -->
 
 #### 🌊 [nautilus-vision-pipeline](https://github.com/alessiomodonesi/nautilus-vision-pipeline)
+
 > **Bachelor's Thesis Project** · *Python, C++, ROS 2 Jazzy, OpenVINO, OpenCV, YOLOv8*
-- Edge vision pipeline for an underwater stereoscopic camera module on a Raspberry Pi 5.
-- Features synchronized image capture, real-time image enhancement (CLAHE + Laplacian sharpening), and 3D object detection with metric range estimation.
+<!-- DESC:nautilus-vision-pipeline:START -->
+<!-- DESC:nautilus-vision-pipeline:END -->
 
 #### ⚙️ [nonsense-generator](https://github.com/alessiomodonesi/nonsense-generator)
+
 > **Software Engineering Project** · *Java*
-- Academic team project developed during the Software Engineering course.
+<!-- DESC:nonsense-generator:START -->
+<!-- DESC:nonsense-generator:END -->
 
 #### 🏭 [PLC-Programming](https://github.com/alessiomodonesi/PLC-Programming)
+
 > **Industrial Automation Lab** · *AWL, Siemens*
-- Industrial automation and PLC logic control projects developed in AWL for Siemens S7 architectures.
+<!-- DESC:PLC-Programming:START -->
+<!-- DESC:PLC-Programming:END -->
 
 #### 📱 [simon-prototype-android](https://github.com/alessiomodonesi/simon-prototype-android)
+
 > **Embedded Systems Project** · *Kotlin, Android*
-- Android-based prototype app created for the Embedded Systems Programming course.
+<!-- DESC:simon-prototype-android:START -->
+<!-- DESC:simon-prototype-android:END -->
 
 ---
 
