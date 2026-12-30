@@ -7,16 +7,24 @@ I'm a Computer Engineering Master's student at the **University of Padua**, focu
 ### 🛠️ Tech Stack
 
 <div align="center">
+  <!-- Programming Languages ​​and Computation -->
   <a href="#no-click">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,kotlin,php,matlab" alt="Linguaggi di Programmazione & Scripting" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,java,kotlin,matlab" alt="Linguaggi di Programmazione & Calcolo" />
   </a>
   <br/>
+  <!-- Web Development -->
   <a href="#no-click">
-    <img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi,cmake,latex,bash" alt="Robotica, Embedded & Framework" />
+    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery,php" alt="Sviluppo Web" />
   </a>
   <br/>
+  <!-- Robotics, Embedded, AI & Build -->
   <a href="#no-click">
-    <img src="https://skillicons.dev/icons?i=apple,linux,git,docker,postgres,vscode,androidstudio" alt="Ambiente di Sviluppo, OS & Strumenti" />
+    <img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi,sklearn,cmake,bash,latex" alt="Robotica, Embedded, AI & Build" />
+  </a>
+  <br/>
+  <!-- OS, DevOps, Database & IDE -->
+  <a href="#no-click">
+    <img src="https://skillicons.dev/icons?i=linux,apple,git,docker,postgres,vscode,androidstudio" alt="OS, DevOps, Database & IDE" />
   </a>
 </div>
 
@@ -100,5 +108,5 @@ Android prototype of the Simon memory game, with portrait and landscape layouts 
 
 - **MSc in Computer Engineering (Intelligent Robotics)** – University of Padua *(2026 – Present)*
 - **BSc in Computer Engineering** – University of Padua *(2023 – 2026)*
-- 🚁 **EASA A1/A3** Certified Drone Pilot
 - 📜 **Cisco IT Essentials** & **ICDL Europe**
+- 🚁 **EASA A1/A3** Certified Drone Pilot
